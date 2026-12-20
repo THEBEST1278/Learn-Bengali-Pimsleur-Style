@@ -730,4 +730,12 @@ window.COURSE = {
   ],
 };
 
+// The pronunciation guide comes from app/lang.js (romanize), wherever a phrase has none.
+for (const unit of window.COURSE.units) {
+  for (const it of unit.items) {
+    if (!it.rom) it.rom = window.LANG.romanize(it.th);
+    for (const p of it.parts || []) if (!p.rom) p.rom = window.LANG.romanize(p.th);
+    for (const n of it.note || []) if (n.th && !n.rom) n.rom = window.LANG.romanize(n.th);
+  }
+}
 })();
