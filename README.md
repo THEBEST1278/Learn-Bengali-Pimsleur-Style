@@ -1,0 +1,124 @@
+# Learn Bengali by Ear
+
+*শুনে শুনে বাংলা শিখুন*
+
+A free, audio-first course in **Bengali** (বাংলা, everyday spoken Bengali as in Bangladesh, with the
+polite *আপনি* for people you don't know) for English speakers. It works like Pimsleur and Anki combined:
+**you learn by listening and speaking, with no reading required at the start**. Bengali has its own
+script, so **every phrase comes with a pronunciation guide in English letters**: *নমস্কার* is
+*nômoshkar*, *ধন্যবাদ* *dhonnobad*. *ô* is the vowel of *law*, *æ* the *a* of *cat*, capitals mark the
+sounds made with the tongue curled back (*T*, *D*, *R*), *h* after a consonant is a puff of air (*kh*,
+*bh*), and *ⁿ* is a vowel said through the nose (*chaⁿd*, the moon).
+
+Where Bangladesh and West Bengal say a thing differently, the course teaches the Bangladesh word and
+gives the West Bengal one in a note (*পানি* and *জল*, water). It teaches both greetings: *আসসালামু
+আলাইকুম*, which most people in Bangladesh use, and *নমস্কার*.
+
+It is built from [Learn Thai by Ear](https://github.com/newhopelaw/learn-thai) by NewhopeLaw, by way of
+Learn Hebrew by Ear, Learn Russian by Ear, Learn Polish by Ear and Learn Hindi by Ear: the same method and
+engine, adapted for Bengali.
+
+## How to use it
+
+1. **Every day: Words.** Press Start. About 15 minutes.
+2. **After each unit: Talk.** Its lesson puts the words in a conversation. Hands free, 20 to 30 minutes.
+3. **From the second week: Letters.** The Bengali script, a group of letters at a time, a few minutes a day.
+4. **A few minutes, when you can: Listen › Hidden vowel and Tricky sounds.**
+
+The **Today** card on the Words tab always says what's next. See [docs/FIRST-MONTH.md](docs/FIRST-MONTH.md).
+
+## Pronunciation
+
+- **The pronunciation guide** is made from the Bengali spelling by `app/lang.js`, so there is nothing to
+  keep in step by hand. It knows the rules a beginner can't see. Every consonant letter carries a
+  **hidden vowel**: not said at the end of most words (*নাম* *nam*) or in the middle of many (*আমরা*
+  *amra*), *ô* where it is said (*কথা* *kôtha*), closing to *o* before an *i* or *u* (*করি* *kori*).
+  *এ* opens to *æ* (*দেখা* *dækha*); *স*, *শ* and *ষ* are all *sh*; a small *য* or *ব* under a letter
+  doubles it (*ধন্যবাদ* *dhonnobad*). A short table (`SAID`) holds the words said otherwise.
+- **The hidden vowel** is the hardest part of reading Bengali. **Letters › Hidden vowel** shows where it
+  is said, pairs one vowel apart (*বন* *bôn*, a forest; *বোন* *bon*, a sister), and the other sound
+  changes; **Listen › Hidden vowel** trains the ear for it.
+- **Letters** ([app/letters.js](app/letters.js)): 52 cards in 7 groups: the vowels, the vowel signs, the
+  consonants, the breathy ones, the curled-back ones, and the joins and marks. **Read** shows phrases you
+  know by ear in plain Bengali letters.
+- **Listen › Tricky sounds:** 9 pairs one sound apart: with or without a puff of air (*কাল* / *খাল*), a
+  dental or curled-back *t* (*তান* / *টান*), the hidden *ô* or a written *o* (*দশ* / *দোষ*), a nasal
+  vowel or not (*কাদা* / *কাঁদা*), the flap or *r* (*পড়া* / *পরা*).
+
+## The method
+
+- **Words** is audio flashcards with spaced repetition. Every phrase has two cards: *What does this
+  mean?* (Bengali → English) and *How do you say…?* (English → Bengali).
+- **The same for a man and a woman.** Bengali verbs don't change for who speaks or who is spoken to;
+  only a few words do (*ছাত্র*, *ছাত্রী*, a student). The learner picks the voice they answer with,
+  Rana's or Mitu's. Verbs do change for *you*: *তুমি* to a friend, *আপনি* politely, and the course
+  says which in every meaning.
+- **Talk** is a Pimsleur-style lesson for each unit, built around a conversation
+  ([app/dialogues.js](app/dialogues.js)).
+- **Word families and stories** (Words › Families): *ঘর*, a room, in *রান্নাঘর*, a kitchen, and
+  *জাদুঘর*, a museum: a house of magic; the days of the week named for the sun, moon and planets, as in
+  Europe.
+- **Songs:** a hidden-vowel chant, the nursery rhyme *আয় আয় চাঁদ মামা*, Tagore's *আমাদের ছোট নদী*
+  and *আমার সোনার বাংলা* (the anthem of Bangladesh), a song of Lalon Fakir, and Psalm 23:1–2 in the old
+  Bengali Bible.
+
+### The voices
+
+Microsoft's Bengali (Bangladesh) neural voices, Pradeep (called Rana here) and Nabanita (Mitu), made
+with [edge-tts](https://github.com/rany2/edge-tts) (`tools/generate_audio.py`). Recordings by native
+speakers replace them phrase by phrase: record on [record.html](record.html), steps in
+[docs/RECORDING-GUIDE.md](docs/RECORDING-GUIDE.md).
+
+## Status
+
+- **A1, Units 1 to 30** and **A2, Units 31 to 36**: 517 phrases, 36 conversations, 144 new sentences for
+  listening, 6 songs, 52 letter cards, 9 sound pairs, 29 word stories and 7 word families.
+- Every phrase should be checked by a native speaker: [docs/REVIEW.md](docs/REVIEW.md) lists the ones
+  we are least sure of.
+
+## Project layout
+
+```
+index.html              the app (the home page)
+app/lang.js             everything about Bengali the engine needs: voices, pronunciation guide, hidden vowel
+app/course.js           course content: units and phrases  ← add material here
+app/dialogues.js        a conversation for each unit's Talk lesson
+app/lexicon.js          the meaning of each word, for the word card
+app/letters.js          the Bengali script, for the Letters tab
+app/tones.js            the hidden-vowel chart, pairs, sound changes and sound pairs
+app/drills.js           new sentences for Listen › New sentences
+app/etymology.js        word stories and word families
+app/songs.js            the songs
+app/app.js              player, scheduling, speech, sessions (from the Thai course)
+audio/male, audio/female    computer voice recordings (tools/generate_audio.py)
+audio/native            native speaker recordings (tools/add_native.py)
+tools/bn.py             the word rules the tools share with app/lang.js
+worker/                 sync between devices (a Cloudflare Worker)
+```
+
+### Adding phrases
+
+```js
+I('want-tea', 'tea, please', 'এক কাপ চা, প্লিজ।'),
+I('student', "I'm a student", 'আমি {ছাত্র|ছাত্রী}।'),   // a man's form | a woman's form
+```
+
+Then:
+
+```sh
+pip install edge-tts
+node tools/check_course.js          # catch mistakes: duplicates, word meanings
+python tools/generate_audio.py      # computer voices for every new phrase
+node tools/recording_list.js        # update the recording lists
+sh tools/bump.sh                    # new version, so installed apps update themselves
+```
+
+## Publishing
+
+Plain static files: nothing to build. **Settings › Pages**, branch `main`, folder `/ (root)`. Sync
+between devices runs on a small Cloudflare Worker (`worker/`, `syncUrl` in `app/lang.js`); to redeploy:
+`cd worker && npm install && npx wrangler deploy`.
+
+## License
+
+CC BY-SA 4.0, as the Thai course it is built from. See [LICENSE](LICENSE).
