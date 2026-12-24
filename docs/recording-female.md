@@ -14,7 +14,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `33199b6f08` | আসসালামু আলাইকুম! | assalamu alaikum! | hello (Muslims, and most people in Bangladesh) |  |
 | `8a15327ac5` | সালাম | shalam | example in the note for: hello (Muslims, and most people in Bangladesh) |  |
 | `f462f7b58a` | ওয়ালাইকুম আসসালাম। | walaikum assalam. | and peace be upon you (the answer) |  |
-| `df218e7af1` | আমার নাম মিতু। | amar nam mitu. | my name is {Rana/Mitu} |  |
+| `df218e7af1` | আমার নাম মিতু। | amar nam mitu. | my name is Mitu |  |
 | `701bd5fb44` | আপনার নাম কী? | apnar nam ki? | what's your name? (politely) |  |
 | `94686892a3` | আপনি | apni | example in the note for: what's your name? (politely) |  |
 | `51e2e89749` | আপনার | apnar | example in the note for: what's your name? (politely) |  |
@@ -38,8 +38,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `49a7e71c5f` | আবার দেখা হবে! | abar dækha hôbe! | see you again! |  |
 | `3bc25a07bc` | আসি। | ashi. | goodbye (I'll be back) |  |
 | `9090c7afee` | শুভ রাত্রি। | shubho ratri. | good night |  |
-| `2d9c11aa30` | ওয়ালাইকুম আসসালাম! আমার নাম মিতু। আপনার নাম কী? | walaikum assalam! amar nam mitu. apnar nam ki? | conversation: And peace be upon you! My name is {Rana/Mitu}. What's your name? |  |
-| `35cc7d20fb` | আমার নাম তানিয়া। আপনার সাথে দেখা হয়ে ভালো লাগলো। | amar nam taniya. apnar shathe dækha hoye bhalo laglo. | conversation: My name is {Sakib/Tania}. Nice to meet you. |  |
+| `2d9c11aa30` | ওয়ালাইকুম আসসালাম! আমার নাম মিতু। আপনার নাম কী? | walaikum assalam! amar nam mitu. apnar nam ki? | conversation: And peace be upon you! My name is Mitu. What's your name? |  |
+| `35cc7d20fb` | আমার নাম তানিয়া। আপনার সাথে দেখা হয়ে ভালো লাগলো। | amar nam taniya. apnar shathe dækha hoye bhalo laglo. | conversation: My name is Tania. Nice to meet you. |  |
 | `8e83ff5c0a` | ভালো আছি, ধন্যবাদ। আর আপনি? | bhalo achhi, dhonnobad. ar apni? | conversation: I'm fine, thank you. And you? |  |
 | `f592756333` | আমিও ভালো আছি। আবার দেখা হবে! | amio bhalo achhi. abar dækha hôbe! | conversation: I'm fine too. See you again! |  |
 
@@ -617,7 +617,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `9a0660bb85` | শুনতে পাচ্ছি না। | shunte pachchhi na. | I can't hear you |  |
 | `3b50d154f4` | আচ্ছা, রাখি! | achchha, rakhi! | OK, bye! (ending a call) |  |
 | `5e697d3929` | হ্যালো, তানিয়ার সাথে কথা বলা যাবে? | hælo, taniyar shathe kôtha bôla jabe? | conversation: Hello, can I speak to Tania? |  |
-| `4117354d03` | আমি মিতু, ওর বন্ধু। | ami mitu, or bondhu. | conversation: It's {Rana/Mitu}, her friend. |  |
+| `4117354d03` | আমি মিতু, ওর বন্ধু। | ami mitu, or bondhu. | conversation: It's Mitu, her friend. |  |
 | `f6b9808bcc` | একটু ধরুন… ও এখন বাসায় নেই। | ekTu dhorun… o ækhon bashay nei. | conversation: Hold on a moment… she's not at home now. |  |
 | `5822b072c7` | আচ্ছা, আমি পরে ফোন করবো। | achchha, ami pôre fon kôrbo. | conversation: OK, I'll call later. |  |
 
