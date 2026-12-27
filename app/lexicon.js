@@ -814,3 +814,21 @@ return {
   "হ্যালো": L("hello (on the phone)", ["hello"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "ক্যাফেতে": { en: "at the café", match: ["at the café"] },
+  "যাও": { en: "go!", match: ["go"] },
+  "রুটি": { en: "bread", match: ["bread"] },
+  "ডিম": { en: "eggs", match: ["eggs"] },
+  "কিনো": { en: "buy! (কিনো না: don't buy)", match: ["buy"] },
+  "চট্টগ্রামে": { en: "in Chittagong", match: ["in chittagong"] },
+  "সোনা": { en: "darling; gold", match: [] },
+  "খাও": { en: "eat!, drink!", match: ["drink"] },
+  "ঘুমাও": { en: "sleep!", match: ["sleep"] },
+  "যেও": { en: "go (যেও না: don't go)", match: ["go"] },
+  "রিনা": { en: "Rina (a name)", match: ["rina"] },
+  "বললো": { en: "(he, she) said", match: ["said"] },
+  "লোক": { en: "a man, a person", match: ["a man"] },
+  "ঈশ্বরকে": { en: "to God", match: ["god"] },
+});

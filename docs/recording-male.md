@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 882 recorded so far.
+For a man: these are the forms a man says. 0 of 898 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1072,3 +1072,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `9a5e4f0ed3` | ক্ষমা | khôma | example for ক্ষ: forgiveness |  |
 | `587bdd1ca6` | র-ফলা | rô-fôla | name of ্র (letter) |  |
 | `1a33d81a6a` | প্রিয় | priyo | example for ্র: dear |  |
+
+## Short texts
+
+| File name | Bengali | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `9802abf5d1` | খোলা | khola | Signs in town: Open |  |
+| `f4df278e0e` | আজ বন্ধ | aj bôndho | Signs in town: Closed today |  |
+| `1f32597e1d` | বের হওয়ার পথ | ber hôwar pôth | Signs in town: Exit |  |
+| `182374c035` | বাথরুম | bathrum | Signs in town: Toilet |  |
+| `02e27c6056` | ফার্মেসি | farmesi | Signs in town: Pharmacy |  |
+| `de663a8644` | হ্যালো! মাফ করো, আমার দেরি হয়ে গেছে। | hælo! maf kôro, amar deri hoye gechhe. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `d9ab8d0843` | অনেক বৃষ্টি হচ্ছে। | ônek brishTi hôchchhe. | A friend who's late: It's raining a lot. |  |
+| `08aaaf3271` | আমি বাসে আছি। | ami base achhi. | A friend who's late: I'm on the bus. |  |
+| `2566cbe377` | আমি দশ মিনিটে ক্যাফেতে আসছি। | ami dôsh miniTe kæfete ashchhi. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `d70d8f1d9e` | আমার খুব খিদে পেয়েছে! পরে দেখা হবে! | amar khub khide peyechhe! pôre dækha hôbe! | A friend who's late: I'm very hungry! See you soon! |  |
+| `576c566706` | একদিন রিনা বাজারে গেল। | ekdin rina bajare gel. | The lost wallet: One day Rina went to the market. |  |
+| `315e5b952a` | হঠাৎ ও বললো: "আমার মানিব্যাগ কোথায়?" | hôThat o bôllo: "amar manibæg kothay?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `47da559a06` | ওর খুব চিন্তা হলো। | or khub chinta hôlo. | The lost wallet: She was very worried. |  |
+| `9dc4032194` | একটা লোক বললো: "এটা কি আপনার মানিব্যাগ?" | ækTa lok bôllo: "æTa ki apnar manibæg?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `c07ede7ae9` | "হ্যাঁ! ধন্যবাদ!" রিনা বললো। | "hæⁿ! dhonnobad!" rina bôllo. | The lost wallet: “Yes! Thank you!” said Rina. |  |
+| `40aea7d948` | শেষে ও খুশি হলো। "ঈশ্বরকে ধন্যবাদ!" | sheshe o khushi hôlo. "ishshorke dhonnobad!" | The lost wallet: In the end she was happy. “Thank God!” |  |

@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 882 recorded so far.
+For a woman: these are the forms a woman says. 0 of 915 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1072,3 +1072,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `9a5e4f0ed3` | ক্ষমা | khôma | example for ক্ষ: forgiveness |  |
 | `587bdd1ca6` | র-ফলা | rô-fôla | name of ্র (letter) |  |
 | `1a33d81a6a` | প্রিয় | priyo | example for ্র: dear |  |
+
+## Short texts
+
+| File name | Bengali | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `9802abf5d1` | খোলা | khola | Signs in town: Open |  |
+| `f4df278e0e` | আজ বন্ধ | aj bôndho | Signs in town: Closed today |  |
+| `1f32597e1d` | বের হওয়ার পথ | ber hôwar pôth | Signs in town: Exit |  |
+| `182374c035` | বাথরুম | bathrum | Signs in town: Toilet |  |
+| `02e27c6056` | ফার্মেসি | farmesi | Signs in town: Pharmacy |  |
+| `0d999a83b8` | নমস্কার! আমার নাম মিতু। | nômoshkar! amar nam mitu. | Mitu introduces herself: Hello! My name is Mitu. |  |
+| `3092d5440b` | আমি ঢাকায় থাকি। | ami Dhakay thaki. | Mitu introduces herself: I live in Dhaka. |  |
+| `2f6052491a` | আমার বয়স ত্রিশ, আমি শিক্ষিকা। | amar bôyosh trish, ami shikkhika. | Mitu introduces herself: I'm thirty, and I'm a teacher. |  |
+| `5d563c7c31` | আমি বিবাহিত, আমার দুইটা ছেলেমেয়ে আছে। | ami bibahit, amar duiTa chhelemeye achhe. | Mitu introduces herself: I'm married and I have two children. |  |
+| `ebbc6f175c` | আমার গান ভালো লাগে। | amar gan bhalo lage. | Mitu introduces herself: I like music. |  |
+| `029642ce5b` | একটু বাজারে যাও। | ekTu bajare jao. | A shopping list: Please go to the market. |  |
+| `61929fc153` | আমাদের রুটি, দুধ আর ডিম লাগবে। | amader ruTi, dudh ar Dim lagbe. | A shopping list: We need bread, milk and eggs. |  |
+| `66550661f8` | আর এক কেজি টমেটো। | ar æk keji TômeTo. | A shopping list: And a kilo of tomatoes. |  |
+| `22fa44603e` | মাছ কিনো না, খুব দামি। | machh kino na, khub dami. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `949e182980` | ধন্যবাদ! সন্ধ্যায় দেখা হবে। | dhonnobad! shônddhay dækha hôbe. | A shopping list: Thank you! See you this evening. |  |
+| `c5e59a5faa` | হ্যালো! আমি এখন চট্টগ্রামে। | hælo! ami ækhon chôTTograme. | A message from Chittagong: Hi! I'm in Chittagong now. |  |
+| `ee75f04031` | আমি প্রথমবার এখানে এসেছি, খুব সুন্দর। | ami prôthombar ækhane eshechhi, khub shundor. | A message from Chittagong: This is my first time here, and it's very beautiful. |  |
+| `ed7a220867` | কাল আমি জাদুঘরে গিয়েছিলাম। | kal ami jadughore giyechhilam. | A message from Chittagong: Yesterday I went to the museum. |  |
+| `c87ca9d054` | খাবার খুব মজা, আর সস্তা। | khabar khub môja, ar shôsta. | A message from Chittagong: The food is very good, and it's cheap. |  |
+| `16e20b20f1` | কাল বৃষ্টি হবে, তাই আমি হোটেলে থাকবো। | kal brishTi hôbe, tai ami hoTele thakbo. | A message from Chittagong: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `f426132250` | তোমার কথা মনে পড়ছে! | tomar kôtha mône pôRchhe! | A message from Chittagong: I miss you! |  |
+| `6fd936fe0d` | হ্যালো সোনা! আজ কেমন আছো? | hælo shona! aj kæmon achho? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `b96910ce46` | তোমার মা বলেছে তোমার জ্বর। | tomar ma bôlechhe tomar jôr. | A message from Grandma: Your mum says you have a fever. |  |
+| `2b39115464` | চা খাও আর অনেক ঘুমাও। | cha khao ar ônek ghumao. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `72fd2267fc` | কাল কাজে যেও না। | kal kaje jeo na. | A message from Grandma: Don't go to work tomorrow. |  |
+| `ea05603b37` | আমি তোমার জন্য প্রার্থনা করছি। | ami tomar jonno prarthona korchhi. | A message from Grandma: I'm praying for you. |  |
+| `d4fe9d3676` | তাড়াতাড়ি সুস্থ হয়ে ওঠো! ঈশ্বর তোমার মঙ্গল করুন! | taRataRi shustho hoye oTho! ishshor tomar mônggol korun! | A message from Grandma: Get well soon. God bless you! |  |
+| `576c566706` | একদিন রিনা বাজারে গেল। | ekdin rina bajare gel. | The lost wallet: One day Rina went to the market. |  |
+| `315e5b952a` | হঠাৎ ও বললো: "আমার মানিব্যাগ কোথায়?" | hôThat o bôllo: "amar manibæg kothay?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `47da559a06` | ওর খুব চিন্তা হলো। | or khub chinta hôlo. | The lost wallet: She was very worried. |  |
+| `9dc4032194` | একটা লোক বললো: "এটা কি আপনার মানিব্যাগ?" | ækTa lok bôllo: "æTa ki apnar manibæg?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `c07ede7ae9` | "হ্যাঁ! ধন্যবাদ!" রিনা বললো। | "hæⁿ! dhonnobad!" rina bôllo. | The lost wallet: “Yes! Thank you!” said Rina. |  |
+| `40aea7d948` | শেষে ও খুশি হলো। "ঈশ্বরকে ধন্যবাদ!" | sheshe o khushi hôlo. "ishshorke dhonnobad!" | The lost wallet: In the end she was happy. “Thank God!” |  |
